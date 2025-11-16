@@ -1,0 +1,9 @@
+torch
+torchvision
+timm
+torch-geometric
+pandas
+numpy
+scikit-learn
+matplotlib
+Pillow
